@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Michael J. Sinoy — Web Developer &amp; UI Designer</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Ambient Deep-Blue Backdrop -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid-overlay" aria-hidden="true"></div>
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <div class="page-shell">
+
+    <!-- Top Navigation Shell -->
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-link">
+          <span class="material-symbols-outlined brand-icon" aria-hidden="true">terminal</span>
+          <span class="brand-text">JMS</span>
+        </a>
+
+        <nav aria-label="Primary" class="primary-nav">
+          <a href="#top" class="nav-link is-active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#process" class="nav-link">Process</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary">Get Connected</a>
+          <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="Toggle navigation menu"
+            aria-expanded="false" aria-controls="mobile-drawer">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-drawer" aria-label="Mobile Navigation" class="mobile-drawer">
+        <div class="container mobile-drawer-links">
+          <a href="#top" class="is-active">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#process">Process</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Floating Right-Side Section Slide Bar -->
+    <aside aria-label="Section Quick Navigation" class="section-rail">
+      <a href="#top" data-rail-target="top" title="Home" aria-label="Home" class="rail-link is-active">
+        <span class="material-symbols-outlined" aria-hidden="true">home</span>
+      </a>
+      <a href="#about" data-rail-target="about" title="About Me" aria-label="About Me" class="rail-link">
+        <span class="material-symbols-outlined" aria-hidden="true">person</span>
+      </a>
+      <a href="#services" data-rail-target="services" title="Services" aria-label="Services" class="rail-link">
+        <span class="material-symbols-outlined" aria-hidden="true">layers</span>
+      </a>
+      <a href="#projects" data-rail-target="projects" title="Projects" aria-label="Projects" class="rail-link">
+        <span class="material-symbols-outlined" aria-hidden="true">grid_view</span>
+      </a>
+      <a href="#education" data-rail-target="education" title="Education" aria-label="Education" class="rail-link">
+        <span class="material-symbols-outlined" aria-hidden="true">school</span>
+      </a>
+      <a href="#process" data-rail-target="process" title="Process" aria-label="Process" class="rail-link">
+        <span class="material-symbols-outlined" aria-hidden="true">settings</span>
+      </a>
+      <a href="#faq" data-rail-target="faq" title="FAQ" aria-label="FAQ" class="rail-link">
+        <span class="material-symbols-outlined" aria-hidden="true">help</span>
+      </a>
+      <a href="#contact" data-rail-target="contact" title="Contact" aria-label="Contact" class="rail-link">
+        <span class="material-symbols-outlined" aria-hidden="true">call</span>
+      </a>
+    </aside>
+
+    <main id="top" class="main-content">
+
+      <!-- Deep Blue Hero -->
+      <section class="container hero-section">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open to OJT &amp; Junior Roles · Davao del Sur, PH</span>
+            </div>
+
+            <h1 class="hero-title">
+              John Michael
+              <span class="hero-title-accent">J. Sinoy</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Web Developer &amp; UI Designer based in Davao del Sur, PH — building responsive React &amp; web
+              interfaces, clean PHP &amp; Laravel backends, and reliable MySQL databases.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#contact" class="btn btn-primary">Get Connected</a>
+              <a href="#projects" class="btn btn-outline">View Projects</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="portrait-orbit">
+              <div class="portrait-frame">
+                <img src="assets/jmpic2.jfif" alt="John Michael J. Sinoy portrait">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Column Feature Strip -->
+        <div class="feature-grid">
+          <article class="glass-card feature-card reveal">
+            <span class="material-symbols-outlined feature-icon" aria-hidden="true">settings</span>
+            <h2 class="card-heading-sm">Focused Skillset</h2>
+            <p class="card-body">
+              Full-stack web and software development with HTML, CSS, JavaScript, React, PHP, Laravel, Java, and MySQL.
+            </p>
+          </article>
+
+          <article class="glass-card feature-card reveal">
+            <span class="material-symbols-outlined feature-icon" aria-hidden="true">work</span>
+            <h2 class="card-heading-sm">Clean UI Craft</h2>
+            <p class="card-body">
+              Responsive, user-friendly interfaces crafted with HTML, CSS, JavaScript, and React.
+            </p>
+          </article>
+
+          <article class="glass-card feature-card reveal">
+            <span class="material-symbols-outlined feature-icon" aria-hidden="true">diamond</span>
+            <h2 class="card-heading-sm">Strong Dedication</h2>
+            <p class="card-body">
+              Disciplined milestone delivery, modular maintainable code, and proactive communication for remote teams.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section id="about" class="container section section-divider">
+        <div class="section-header-center reveal">
+          <span class="eyebrow">ABOUT ME</span>
+          <h2 class="section-title-sans">A Passionate Developer Who Loves to Code</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="glass-card about-photo-frame">
+              <img src="assets/jmpic.jfif" alt="John Michael J. Sinoy working at desk">
+            </div>
+            <div class="about-highlight">
+              <span class="highlight-number">2</span>
+              <span class="card-body">Featured Web &amp; MySQL Systems</span>
+            </div>
+          </div>
+
+          <div class="about-details reveal">
+            <h3 class="heading-md">About Me</h3>
+            <p class="card-body">
+              I am a dedicated Web Developer and UI Designer working with HTML, CSS, JavaScript, React, PHP, Laravel,
+              Java, and MySQL. I focus on clean code, structured databases, and responsive user experiences built with
+              VS Code, MySQL Workbench, and NetBeans.
+            </p>
+
+            <div class="info-grid">
+              <div class="info-item">
+                <span class="info-label">Name</span>
+                <span class="info-value">John Michael J. Sinoy</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Location</span>
+                <span class="info-value">Davao del Sur, Philippines</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Email</span>
+                <span class="info-value">jmsinoy09@gmail.com</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Degree</span>
+                <span class="info-value">BSIT (DSSC)</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Core Stack</span>
+                <span class="info-value">React, PHP, Laravel, Java, MySQL</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Availability</span>
+                <span class="info-value is-accent">Open to OJT &amp; Junior Roles</span>
+              </div>
+            </div>
+
+            <div class="skills-compact" aria-label="Technical Skills">
+              <div class="skill-group">
+                <span class="skill-group-title">Frontend Development</span>
+                <div class="tag-cloud">
+                  <span class="skill-pill">HTML</span>
+                  <span class="skill-pill">CSS</span>
+                  <span class="skill-pill">JavaScript</span>
+                  <span class="skill-pill">React</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <span class="skill-group-title">Backend Development</span>
+                <div class="tag-cloud">
+                  <span class="skill-pill">PHP</span>
+                  <span class="skill-pill">Laravel</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <span class="skill-group-title">Programming</span>
+                <div class="tag-cloud">
+                  <span class="skill-pill">Java</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <span class="skill-group-title">Database</span>
+                <div class="tag-cloud">
+                  <span class="skill-pill">MySQL</span>
+                </div>
+              </div>
+
+              <div class="skill-group skill-group-wide">
+                <span class="skill-group-title">Development Tools</span>
+                <div class="tag-cloud">
+                  <span class="skill-pill">VS Code</span>
+                  <span class="skill-pill">MySQL Workbench</span>
+                  <span class="skill-pill">NetBeans</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Column Stats Row -->
+        <div class="stats-grid">
+          <div class="glass-card stat-card reveal">
+            <span class="stat-value">2</span>
+            <span class="stat-label">Featured Projects</span>
+          </div>
+          <div class="glass-card stat-card reveal">
+            <span class="stat-value">4</span>
+            <span class="stat-label">Core Services</span>
+          </div>
+          <div class="glass-card stat-card reveal">
+            <span class="stat-value">3NF</span>
+            <span class="stat-label">MySQL Schemas</span>
+          </div>
+          <div class="glass-card stat-card reveal">
+            <span class="stat-value">BSIT</span>
+            <span class="stat-label">DSSC Foundation</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services & What I Offer -->
+      <section id="services" class="container section section-divider">
+        <div class="section-header-split reveal">
+          <div class="section-header-split-title">
+            <span class="eyebrow">SERVICES &amp; CAPABILITIES</span>
+            <h2 class="section-title-serif">What I build &amp; offer</h2>
+          </div>
+          <p class="card-body section-header-desc">
+            Comprehensive digital solutions, from scalable backend architecture and relational databases to modern user
+            experiences.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="glass-card service-card reveal">
+            <div class="service-top">
+              <div class="service-icon-badge">
+                <span class="material-symbols-outlined" aria-hidden="true">web</span>
+              </div>
+              <h3 class="card-heading-sm">Frontend Development</h3>
+              <p class="card-body">
+                Building clean, responsive user interfaces with semantic HTML, modern CSS, JavaScript, and React
+                components.
+              </p>
+              <ul class="check-list">
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>Responsive HTML &amp; CSS
+                  Layouts</li>
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>Interactive JavaScript &amp;
+                  React UIs</li>
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>Clean, Mobile-Friendly
+                  Experiences</li>
+              </ul>
+            </div>
+            <div class="card-footer-meta">HTML · CSS · JAVASCRIPT · REACT</div>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div class="service-top">
+              <div class="service-icon-badge">
+                <span class="material-symbols-outlined" aria-hidden="true">api</span>
+              </div>
+              <h3 class="card-heading-sm">Backend Development</h3>
+              <p class="card-body">
+                Engineering reliable server-side logic, authentication, and web applications powered by PHP and Laravel.
+              </p>
+              <ul class="check-list">
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>MVC Architecture with Laravel
+                  &amp; PHP</li>
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>Form Validation &amp; Role
+                  Permissions</li>
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>Structured Backend Workflows
+                </li>
+              </ul>
+            </div>
+            <div class="card-footer-meta">PHP · LARAVEL · VS CODE</div>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div class="service-top">
+              <div class="service-icon-badge">
+                <span class="material-symbols-outlined" aria-hidden="true">terminal</span>
+              </div>
+              <h3 class="card-heading-sm">Java Programming</h3>
+              <p class="card-body">
+                Developing structured object-oriented programs and desktop applications in Java using NetBeans.
+              </p>
+              <ul class="check-list">
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>Object-Oriented Java
+                  Applications</li>
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>Desktop Utilities &amp; POS
+                  Workflows</li>
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>MySQL Database Integration
+                </li>
+              </ul>
+            </div>
+            <div class="card-footer-meta">JAVA · NETBEANS · MYSQL</div>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div class="service-top">
+              <div class="service-icon-badge">
+                <span class="material-symbols-outlined" aria-hidden="true">database</span>
+              </div>
+              <h3 class="card-heading-sm">MySQL Database Management</h3>
+              <p class="card-body">
+                Designing normalized relational schemas in MySQL with clean table relationships and queries via MySQL
+                Workbench.
+              </p>
+              <ul class="check-list">
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>Relational Schema Modeling
+                  (3NF)</li>
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>SQL Queries &amp; Foreign Key
+                  Integrity</li>
+                <li><span class="material-symbols-outlined" aria-hidden="true">check</span>Visual Modeling in MySQL
+                  Workbench</li>
+              </ul>
+            </div>
+            <div class="card-footer-meta">MYSQL · MYSQL WORKBENCH</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Projects Showcase + Case Modal -->
+      <section id="projects" class="container section section-divider">
+        <div class="section-header-split reveal">
+          <div class="section-header-split-title">
+            <span class="eyebrow">PROJECTS SHOWCASE</span>
+            <h2 class="section-title-serif">Selected builds &amp; systems</h2>
+          </div>
+        </div>
+
+        <div id="projects-list" class="projects-list">
+          <article class="glass-card project-row reveal">
+            <div class="project-thumb">
+              <a href="https://github.com/johnmichaelsinoy" target="_blank" rel="noopener noreferrer"
+                aria-label="Open Barangay Inventory Management System project">
+                <img src="assets/jmpic4.PNG" alt="Barangay Inventory Management System">
+              </a>
+            </div>
+            <div class="project-info">
+              <span class="eyebrow">PHP · LARAVEL · MYSQL</span>
+              <h3 class="heading-md">
+                <a href="https://github.com/johnmichaelsinoy" target="_blank" rel="noopener noreferrer"
+                  class="project-title-link">
+                  <span>Barangay Inventory Management System</span>
+                </a>
+              </h3>
+              <p class="card-body">
+                Web-based resource and inventory tracking portal for barangay operations, managing supplies, equipment
+                borrowing, stock monitoring, and administrative reporting.
+              </p>
+            </div>
+            <div class="project-meta">
+              <div class="project-metric">
+                <span class="metric-tag">Laravel · MySQL</span>
+                <span class="card-body-sm">Resource &amp; stock tracking</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/johnmichaelsinoy" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-chip btn-chip-primary">
+                  <span>Open Project</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
+                </a>
+                <button type="button" data-case="barangayinventory" class="btn btn-chip">
+                  <span>Inspect case</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-row reveal">
+            <div class="project-thumb">
+              <a href="https://traxiswebapp-production.up.railway.app/" target="_blank" rel="noopener noreferrer"
+                aria-label="Open TRAXIS - Tractor Dispatch and IoT - GPS Telemetry project">
+                <img src="assets/jmpic5.PNG" alt="TRAXIS - Tractor Dispatch &amp; IoT - GPS Telemetry">
+              </a>
+            </div>
+            <div class="project-info">
+              <span class="eyebrow">REACT · LARAVEL · MYSQL</span>
+              <h3 class="heading-md">
+                <a href="https://traxiswebapp-production.up.railway.app/" target="_blank" rel="noopener noreferrer"
+                  class="project-title-link">
+                  <span>TRAXIS - Tractor Dispatch &amp; IoT - GPS Telemetry</span>
+                </a>
+              </h3>
+              <p class="card-body">
+                Built for Davao del Sur sugarcane planters and the DMDDCPI Central Sugar motorpool. Supports
+                payment-verified FCFS queue dispatch, mandatory pre-deployment safety inspections, GPS boundary shoelace
+                area validation, and multi-factor fuel analytics.
+              </p>
+            </div>
+            <div class="project-meta">
+              <div class="project-metric">
+                <span class="metric-tag">React · Laravel</span>
+                <span class="card-body-sm">FCFS dispatch &amp; GPS telemetry</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://traxiswebapp-production.up.railway.app/" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-chip btn-chip-primary">
+                  <span>Open Project</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
+                </a>
+                <button type="button" data-case="traxis" class="btn btn-chip">
+                  <span>Inspect case</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Educational Background -->
+      <section id="education" class="container section section-divider">
+        <div class="section-header-split-title reveal" style="margin-bottom: 32px;">
+          <span class="eyebrow">EDUCATIONAL BACKGROUND</span>
+          <h2 class="section-title-serif">Academic &amp; technical foundation</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="glass-card edu-card reveal">
+            <div class="edu-body">
+              <span class="eyebrow">TERTIARY EDUCATION · COLLEGE</span>
+              <h3 class="card-heading-sm">Bachelor of Science in Information Technology (BSIT)</h3>
+              <p class="edu-sub">Davao del Sur State College (DSSC) · Institute of Computing Studies</p>
+              <p class="card-body">
+                Comprehensive training in software engineering, MySQL database management, full-stack web development,
+                and Java programming.
+              </p>
+            </div>
+            <span class="card-footer-meta">HTML · CSS · JS · REACT · PHP · LARAVEL · JAVA · MYSQL</span>
+          </article>
+
+          <article class="glass-card edu-card reveal">
+            <div class="edu-body">
+              <span class="eyebrow">SECONDARY · SENIOR HIGH</span>
+              <h3 class="card-heading-sm">TVL Track — Information &amp; Communications Technology</h3>
+              <p class="edu-sub">Computer Systems &amp; Programming Fundamentals</p>
+              <p class="card-body">
+                Specialized secondary education covering computer systems, foundational programming logic, hardware
+                servicing, and networking.
+              </p>
+            </div>
+            <span class="card-footer-meta">PROGRAMMING · HARDWARE · NETWORKING</span>
+          </article>
+
+          <article class="glass-card edu-card reveal">
+            <div class="edu-body">
+              <span class="eyebrow eyebrow-muted">SECONDARY · JUNIOR HIGH</span>
+              <h3 class="card-heading-sm">Junior High School Completer</h3>
+              <p class="edu-sub">General Secondary Curriculum · Davao del Sur</p>
+              <p class="card-body">
+                Strong emphasis on mathematics, natural sciences, introductory computer literacy, and academic
+                competitions.
+              </p>
+            </div>
+            <span class="card-footer-meta">MATHEMATICS · COMPUTER LITERACY · LEADERSHIP</span>
+          </article>
+
+          <article class="glass-card edu-card reveal">
+            <div class="edu-body">
+              <span class="eyebrow eyebrow-muted">PRIMARY · ELEMENTARY</span>
+              <h3 class="card-heading-sm">Elementary School Graduate</h3>
+              <p class="edu-sub">Basic Education Curriculum · Davao del Sur</p>
+              <p class="card-body">
+                Established core foundations in reading, writing, mathematical computation, and early problem-solving.
+              </p>
+            </div>
+            <span class="card-footer-meta">PRIMARY GRADUATE · FOUNDATIONAL LEARNING</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Work Process & Core Engineering Values -->
+      <section id="process" class="container section section-divider">
+        <div class="section-header-split-title reveal" style="margin-bottom: 32px;">
+          <span class="eyebrow">WORK PROCESS &amp; VALUES</span>
+          <h2 class="section-title-serif">From discovery to deployment</h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="glass-card process-card reveal">
+            <span class="eyebrow">DISCOVERY &amp; PLANNING</span>
+            <h3 class="card-heading-sm">Scope &amp; Wireframes</h3>
+            <p class="card-body-sm">Analyzing user requirements, mapping user stories, and drafting wireframes to align
+              direction.</p>
+          </article>
+          <article class="glass-card process-card reveal">
+            <span class="eyebrow">ARCHITECTURE &amp; DB</span>
+            <h3 class="card-heading-sm">ERDs &amp; API Contracts</h3>
+            <p class="card-body-sm">Designing normalized relational schemas, index strategies, and clean REST API
+              contracts.</p>
+          </article>
+          <article class="glass-card process-card reveal">
+            <span class="eyebrow">DEVELOPMENT</span>
+            <h3 class="card-heading-sm">Clean Code &amp; UI</h3>
+            <p class="card-body-sm">Writing modular code, building responsive layouts across devices, and continuous
+              validation.</p>
+          </article>
+          <article class="glass-card process-card reveal">
+            <span class="eyebrow">DEPLOYMENT</span>
+            <h3 class="card-heading-sm">Testing &amp; Handover</h3>
+            <p class="card-body-sm">Testing features in VS Code and NetBeans, verifying MySQL queries, and preparing
+              clear documentation.</p>
+          </article>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card reveal">
+            <h4 class="value-title">Analytical Problem-Solving</h4>
+            <p class="card-body-sm">Deconstructing complex business logic into clean, solvable components.</p>
+          </div>
+          <div class="value-card reveal">
+            <h4 class="value-title">Clean &amp; Maintainable Code</h4>
+            <p class="card-body-sm">Consistent naming, modular architecture, and self-documenting code.</p>
+          </div>
+          <div class="value-card reveal">
+            <h4 class="value-title">Agility &amp; Fast Adaptation</h4>
+            <p class="card-body-sm">Studying official documentation and staying resilient as stacks evolve.</p>
+          </div>
+          <div class="value-card reveal">
+            <h4 class="value-title">Transparent Communication</h4>
+            <p class="card-body-sm">Proactive progress reporting, structured workflows, and reliable teamwork.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Frequently Asked Questions (FAQ) Accordion -->
+      <section id="faq" class="container section section-divider">
+        <div class="faq-grid">
+          <div class="faq-intro reveal">
+            <span class="eyebrow">FAQ</span>
+            <h2 class="section-title-serif">Common questions</h2>
+            <p class="card-body">
+              Availability, primary stack, and how I collaborate with remote teams.
+            </p>
+          </div>
+
+          <div class="faq-list reveal">
+            <div class="faq-item" data-open="true">
+              <button type="button" aria-expanded="true" class="faq-trigger">
+                <span class="card-heading-sm">Are you open to internships (OJT), junior roles, or freelance
+                  contracts?</span>
+                <span class="material-symbols-outlined faq-icon" aria-hidden="true">remove</span>
+              </button>
+              <div class="faq-panel">
+                <p class="card-body">Yes! I am actively available for internships (OJT), entry-level web developer
+                  positions, and freelance projects.</p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-open="false">
+              <button type="button" aria-expanded="false" class="faq-trigger">
+                <span class="card-heading-sm">What is your primary technical stack?</span>
+                <span class="material-symbols-outlined faq-icon" aria-hidden="true">add</span>
+              </button>
+              <div class="faq-panel is-hidden">
+                <p class="card-body">HTML, CSS, JavaScript, and React for frontend development; PHP and Laravel for
+                  backend development; Java for programming; MySQL for databases; and VS Code, MySQL Workbench, and
+                  NetBeans as development tools.</p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-open="false">
+              <button type="button" aria-expanded="false" class="faq-trigger">
+                <span class="card-heading-sm">How do you approach learning unfamiliar technologies or frameworks?</span>
+                <span class="material-symbols-outlined faq-icon" aria-hidden="true">add</span>
+              </button>
+              <div class="faq-panel is-hidden">
+                <p class="card-body">I study the official documentation, understand the core concepts, and build
+                  hands-on mini-projects to master them quickly.</p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-open="false">
+              <button type="button" aria-expanded="false" class="faq-trigger">
+                <span class="card-heading-sm">Can you collaborate effectively in remote or distributed teams?</span>
+                <span class="material-symbols-outlined faq-icon" aria-hidden="true">add</span>
+              </button>
+              <div class="faq-panel is-hidden">
+                <p class="card-body">Yes. I practice clear documentation, milestone tracking, and proactive
+                  communication to stay aligned with teams.</p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-open="false">
+              <button type="button" aria-expanded="false" class="faq-trigger">
+                <span class="card-heading-sm">How do you ensure project deadlines and quality are met?</span>
+                <span class="material-symbols-outlined faq-icon" aria-hidden="true">add</span>
+              </button>
+              <div class="faq-panel is-hidden">
+                <p class="card-body">By breaking projects into clear milestones, prioritizing core features first, and
+                  testing early and continuously.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Direct Contact & Project Inquiry -->
+      <section id="contact" class="container section">
+        <div class="contact-box reveal">
+          <div class="contact-grid">
+
+            <div class="contact-info">
+              <span class="eyebrow">CONTACT ME</span>
+              <h2 class="section-title-serif">Let&#39;s build something reliable.</h2>
+              <p class="card-body">
+                Available for internships (OJT), junior developer roles, and freelance web projects. Reach out directly
+                or send a brief.
+              </p>
+
+              <div class="contact-links-wrap">
+                <button id="copy-email-btn" type="button" class="copy-email-btn">
+                  <span class="material-symbols-outlined" aria-hidden="true">content_copy</span>
+                  <span id="copy-email-label" class="mono-sm">jmsinoy09@gmail.com</span>
+                </button>
+
+                <div class="social-row">
+                  <a href="https://github.com/johnmichaelsinoy" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <span aria-hidden="true">·</span>
+                  <a href="https://linkedin.com/in/johnmichaelsinoy" target="_blank"
+                    rel="noopener noreferrer">LinkedIn</a>
+                  <span aria-hidden="true">·</span>
+                  <span>Davao del Sur, Philippines</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <form id="inquiry-form" action="https://api.web3forms.com/submit" method="POST" class="inquiry-form">
+                <input type="hidden" name="access_key" value="2ecad31f-93a1-44a7-9f50-f7e875d7eaee">
+                <input type="hidden" name="subject" value="New message from JMS Portfolio">
+                <input type="hidden" name="from_name" value="JMS Portfolio">
+                <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
+
+                <label class="field-group">
+                  <span class="field-label">Your name</span>
+                  <input required type="text" name="name" placeholder="Alex Rivera" class="form-control">
+                </label>
+
+                <label class="field-group">
+                  <span class="field-label">Email address</span>
+                  <div class="input-icon-wrap">
+                    <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+                    <input required type="email" name="email" placeholder="you@company.com" inputmode="email"
+                      class="form-control form-control-with-icon">
+                  </div>
+                </label>
+
+                <label class="field-group form-span-2">
+                  <span class="field-label">Message</span>
+                  <textarea required name="message" rows="3"
+                    placeholder="Tell me about the role, OJT opportunity, or web project..."
+                    class="form-control"></textarea>
+                </label>
+
+                <div class="form-footer form-span-2">
+                  <span id="form-status" class="form-status">Direct response within 24 hours.</span>
+                  <button id="inquiry-submit-btn" type="submit" class="btn btn-primary">Send message</button>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span class="footer-copy">© 2026 John Michael J. Sinoy. All rights reserved.</span>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Case Study Preview Modal -->
+  <div id="case-modal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span id="modal-tag" class="eyebrow">PROJECT</span>
+          <h3 id="modal-title" class="modal-title">Project Title</h3>
+        </div>
+        <button id="modal-close-btn" type="button" aria-label="Close project preview" class="modal-close-btn">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <img id="modal-img" src="assets/jmpic4.PNG" alt="" class="modal-img">
+      <p id="modal-desc" class="card-body"></p>
+      <div class="modal-footer">
+        <span id="modal-metric" class="eyebrow"></span>
+        <div class="modal-actions">
+          <a id="modal-visit-link" href="https://github.com/johnmichaelsinoy" target="_blank" rel="noopener noreferrer"
+            class="btn btn-chip btn-chip-primary">
+            <span>Open Project</span>
+            <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
+          </a>
+          <a id="modal-contact-link" href="#contact" class="modal-cta">
+            <span>Ask about this project</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
