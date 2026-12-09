@@ -4,7 +4,7 @@ const CASE_DATA = {
   barangayinventory: {
     tag: "PHP · LARAVEL · MYSQL",
     title: "Barangay Inventory Management System",
-    img: "assets/jmpic4.PNG",
+    img: "jmpic4.PNG",
     desc: "Web-based resource and inventory tracking portal built with PHP, Laravel, and MySQL to manage barangay supplies, equipment borrowing and returns, stock level monitoring, and administrative reports.",
     metric: "LARAVEL · MYSQL",
     url: "https://github.com/johnmichaelsinoy"
@@ -12,7 +12,7 @@ const CASE_DATA = {
   traxis: {
     tag: "REACT · LARAVEL · MYSQL",
     title: "TRAXIS - Tractor Dispatch & IoT - GPS Telemetry",
-    img: "assets/jmpic5.PNG",
+    img: "jmpic5.PNG",
     desc: "Built for Davao del Sur sugarcane planters and the DMDDCPI Central Sugar motorpool. Supports payment-verified FCFS queue dispatch, mandatory pre-deployment safety inspections, GPS boundary shoelace area validation, and multi-factor fuel analytics.",
     metric: "REACT · LARAVEL · MYSQL",
     url: "https://traxiswebapp-production.up.railway.app/"
